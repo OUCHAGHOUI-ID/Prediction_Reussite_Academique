@@ -1,0 +1,42 @@
+{
+  "Dummy Classifier": [
+    [
+      53,
+      0
+    ],
+    [
+      26,
+      0
+    ]
+  ],
+  "Régression logistique": [
+    [
+      52,
+      1
+    ],
+    [
+      3,
+      23
+    ]
+  ],
+  "Arbre de décision": [
+    [
+      47,
+      6
+    ],
+    [
+      6,
+      20
+    ]
+  ],
+  "Random Forest": [
+    [
+      50,
+      3
+    ],
+    [
+      3,
+      23
+    ]
+  ]
+}
